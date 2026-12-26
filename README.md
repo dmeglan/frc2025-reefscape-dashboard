@@ -9,11 +9,11 @@ the top-30 robots by Local EPA.
 
 | Item | Count |
 |---|---|
-| Robots | 111 |
-| Downloadable CAD | 97 |
-| Technical binder or code only | 6 |
+| Robots | 119 |
+| Downloadable CAD | 103 |
+| Technical binder or code only | 8 |
 | No public design material (top 30 only) | 8 |
-| Subsystem profiles | 51 |
+| Subsystem profiles | 97 |
 | Study picks | 37 |
 
 ## Sources
@@ -27,4 +27,4 @@ Each entry states only what the team's public material says. "Unconfirmed" means
 material does not state the detail. To correct an entry, post in the Chief Delphi thread for
 these dashboards. A correction from a team member is applied as written.
 
-Last full research pass: 2026-10-17.
+Last full research pass: 2026-10-17. Last update: 2026-12-25.

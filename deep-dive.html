@@ -114,12 +114,13 @@ function render(){
     if(po&&c.dataset.pick!='1')ok=false;
     c.style.display=ok?'':'none'; if(ok)n++;
   });
-  document.getElementById('count').textContent=n+' teams';
+  document.getElementById('count').textContent='Showing '+n+' of '+document.querySelectorAll('.card').length+' robots';
 }
 ['q','arch','cad'].forEach(id=>document.getElementById(id).addEventListener('input',render));
 const pk=document.getElementById('pick');
 pk.onclick=function(){this.classList.toggle('on');render();};
 pk.onkeydown=function(e){if(e.key=='Enter'||e.key==' '){e.preventDefault();pk.onclick.call(pk);}};
 document.querySelectorAll('.card.pick').forEach(c=>c.classList.add('open'));
+document.getElementById('pick').textContent='\u2605 Study picks ('+document.querySelectorAll('.card.pick').length+')';
 render();
 </script></body></html>
